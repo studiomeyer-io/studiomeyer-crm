@@ -1,12 +1,12 @@
 <!-- studiomeyer-mcp-stack-banner:start -->
-> **Part of the [StudioMeyer MCP Stack](https://studiomeyer.io)** — Built in Mallorca 🌴 · ⭐ if you use it
+> **Part of the [StudioMeyer MCP Stack](https://studiomeyer.io)** · Built in Mallorca 🌴 · ⭐ if you use it
 <!-- studiomeyer-mcp-stack-banner:end -->
 
 # StudioMeyer CRM
 
 [![smithery badge](https://smithery.ai/badge/cod-gb2l/StudioMeyer-CRM)](https://smithery.ai/servers/cod-gb2l/StudioMeyer-CRM)
 
-**AI-native CRM as MCP Server. 37 tools, 4 resources, 3 prompts, and an interactive in-chat dashboard. No separate dashboard to log into — your AI is the interface.**
+**Manage contacts and deals from your AI client.** StudioMeyer CRM provides 37 tools, 4 resources and 3 prompts. Clients that support MCP Apps can display your pipeline in the chat.
 
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.studiomeyer%2Fcrm-blue)](https://registry.modelcontextprotocol.io/servers/io.studiomeyer/crm)
 [![MCPize](https://img.shields.io/badge/MCPize-studiomeyer--crm-purple)](https://mcpize.com/mcp/studiomeyer-crm)
@@ -26,37 +26,43 @@ From a small studio in Palma de Mallorca.
 
 ## What is this?
 
-StudioMeyer CRM is a **headless contact server** built as an MCP server. Instead of clicking through a CRM dashboard, you talk to your AI assistant — it manages companies, contacts, deals, leads, follow-ups, and revenue analytics for you. When you want to *see* the pipeline, it renders an interactive dashboard right inside the chat.
-
-A production-ready, **EU-hosted, GDPR-native** standalone MCP CRM. Not a bridge to HubSpot or Salesforce — a complete CRM that lives inside your AI workflow, with subject-rights (Art. 15 / Art. 17) built in as tools.
-
----
+StudioMeyer CRM is a hosted CRM you can use through the Model Context Protocol (MCP). Ask your assistant to find overdue follow-ups, summarize a deal or show your sales pipeline. The service stores your CRM records in PostgreSQL in Germany.
 
 ## Quick Start
 
-### Option 1: Claude Desktop / Cowork
+Use `https://crm.studiomeyer.io/mcp` as the server URL. Sign in with Google, GitHub, Discord or email. For email sign-in, follow the link or enter the eight-digit code from the same message. Review the requested permissions before you approve the connection.
 
-Add the server URL in Claude Desktop settings:
+### Claude Desktop and Cowork
 
-```
-https://crm.studiomeyer.io/mcp
-```
+In Settings, open Connectors and add a custom connector with the server URL.
 
-You'll receive a sign-in link via email to verify your identity — no passwords needed.
-
-### Option 2: Claude Code
+### Claude Code
 
 ```bash
-claude mcp add crm --transport streamable-http https://crm.studiomeyer.io/mcp
+claude mcp add --transport http crm https://crm.studiomeyer.io/mcp
 ```
 
-### Option 3: Cursor / VS Code / Windsurf / Zed
+### Cursor
+
+Open MCP settings, add an HTTP server and enter the server URL. Sign in through the browser.
+
+### Grok Bot
+
+Send this prompt and open the sign-in card in the chat.
+
+> Set up StudioMeyer CRM for me. The server URL is https://crm.studiomeyer.io/mcp. After I sign in, read the crm_guide guide.
+
+### ChatGPT
+
+Your workspace needs permission to add custom MCP servers. On the web, open Plugins, add a custom MCP server and enter the server URL. Choose OAuth, sign in and check which tools are available.
+
+### Clients using a local bridge
 
 ```bash
 npx mcp-remote https://crm.studiomeyer.io/mcp
 ```
 
-### Option 4: MCPize
+### MCPize
 
 ```
 https://mcpize.com/mcp/studiomeyer-crm
@@ -72,8 +78,8 @@ Subscribe and connect via the MCPize gateway.
 
 | Tool | Description |
 |------|-------------|
-| `crm_schema` | The CRM's own schema — entities, required-for-create fields, valid enums, relations. Call it before writing so the AI uses the right shape instead of guessing. |
-| `crm_attention` | "What should I act on?" — overdue follow-ups, stale deals, deals missing a value, unconverted hot leads, each with a recommended next step. |
+| `crm_schema` | The CRM's own schema · entities, required-for-create fields, valid enums, relations. Call it before writing so the AI uses the right shape instead of guessing. |
+| `crm_attention` | "What should I act on?" · overdue follow-ups, stale deals, deals missing a value, unconverted hot leads, each with a recommended next step. |
 
 ### Core CRM
 
@@ -94,7 +100,7 @@ Subscribe and connect via the MCPize gateway.
 | `crm_follow_up` | Create, list, or complete follow-ups with priority and overdue tracking |
 | `crm_search` | Full-text search across all entities (German + English stemming) |
 | `crm_health_scores` | Health scores 0-100 with factor breakdown |
-| `crm_dashboard` | Pipeline + MRR + health + activity + alerts in one call — renders the in-chat dashboard widget |
+| `crm_dashboard` | Pipeline + MRR + health + activity + alerts in one call · renders the in-chat dashboard widget |
 | `crm_stats` | Aggregate metrics |
 | `crm_sync_stripe` | Sync revenue data from Stripe |
 | `crm_revenue_report` | MRR/ARR/growth by company and product |
@@ -108,11 +114,11 @@ Subscribe and connect via the MCPize gateway.
 
 | Tool | Description |
 |------|-------------|
-| `crm_gdpr` | Subject rights by natural language — **Art. 15** access export (the full record held for a data subject) and **Art. 17** erasure (preview the cascade with `dryRun`, then erase), logged for the compliance trail |
+| `crm_gdpr` | Subject rights by natural language · **Art. 15** access export (the full record held for a data subject) and **Art. 17** erasure (preview the cascade with `dryRun`, then erase), logged for the compliance trail |
 
-### Management — delete (with `dryRun` safety)
+### Management · delete (with `dryRun` safety)
 
-Every delete accepts `dryRun: true` to preview exactly what would be removed (including cascade) before you confirm. Deletes also snapshot the record into the audit log, so they are forensically restorable.
+Run a deletion with `dryRun: true` to review which records it would affect before confirming.
 
 | Tool | Description |
 |------|-------------|
@@ -132,13 +138,14 @@ Every delete accepts `dryRun: true` to preview exactly what would be removed (in
 | `crm_handoff` | Task queue between Claude Code and Cowork |
 | `server_status` | Server health and configuration |
 
-### Resources (3)
+### Resources (4)
 
 | Resource | Description |
 |----------|-------------|
 | `crm://pipeline` | Current pipeline state |
 | `crm://dashboard` | Dashboard overview |
 | `crm://follow-ups` | Pending follow-ups |
+| `ui://crm/dashboard.html` | Interactive dashboard for clients with MCP Apps |
 
 ### Prompts (3)
 
@@ -164,33 +171,17 @@ Searches across companies, contacts, interactions, deals, notes, leads, and tags
 
 ---
 
-## What Makes This Different
+## Try it
 
-| Feature | StudioMeyer CRM | HubSpot MCP | Pipedrive MCP | nxt3d/mcp-crm |
-|---------|-----------------|-------------|---------------|---------------|
-| Standalone CRM | Yes | Bridge only | Bridge only | SQLite PoC |
-| Tools | 37 | ~10 | ~8 | ~5 |
-| MCP-native | Yes | Wrapper | Wrapper | Yes |
-| In-chat dashboard (MCP App) | Yes | No | No | No |
-| Schema discovery tool | Yes | No | No | No |
-| Pipeline + Deals | Yes | Via HubSpot | Via Pipedrive | No |
-| Lead Management | Yes | Via HubSpot | Via Pipedrive | No |
-| Follow-ups | Yes | No | No | No |
-| CSV Import/Export | Yes | No | No | No |
-| Revenue Analytics | Yes | Via HubSpot | Via Pipedrive | No |
-| Health Scores | Yes | No | No | No |
-| Audit Log | Yes | No | No | No |
-| GDPR subject rights (Art. 15/17) | Yes | No | No | No |
-| Safe deletes (dry-run preview) | Yes | No | No | No |
-| Built-in Guide | 12 topics | No | No | No |
-| Stripe Sync | Yes | No | No | No |
-| Zero-Knowledge Creds | Yes | No | No | No |
-| EU-hosted (Frankfurt) | Yes | US | US | self-host |
-| Hosted MCP | Yes | No | No | No |
+1. Ask for the open deals grouped by stage.
+2. Ask which follow-ups are overdue and which deals have no next step.
+3. Open the dashboard to review the pipeline. If your client only displays text, ask for a summary of the totals.
 
 ---
 
 ## Pricing
+
+[Monthly plans on studiomeyer.io](https://studiomeyer.io/en/services/crm#pricing) cover the hosted CRM. The [Gumroad membership](https://studiomeyer.gumroad.com/l/crm) covers CRM Pro.
 
 | Plan | Price | Included |
 |------|-------|----------|
@@ -202,14 +193,14 @@ Searches across companies, contacts, interactions, deals, notes, leads, and tags
 
 ## Security
 
-- **Magic Link Authentication** — email verification on every sign-in. No passwords stored. You receive a single-use link that expires in 10 minutes. Nobody can access your data without proving email ownership.
+- Sign in with Google, GitHub, Discord or an email link or code. Using the link or the code completes the same sign-in attempt.
 - **OAuth 2.1** with PKCE S256 (RFC 8414, 7591, 9728, 7009)
-- **Database:** Supabase EU (Frankfurt, Germany), SOC 2 Type II
+- CRM data is stored in PostgreSQL in Germany.
 - **Multi-tenant:** Shared-table isolation enforced in the data layer, with a static CI gate that fails the build if a query forgets its tenant scope
 - **GDPR / DSGVO:** EU data residency + Art. 15 access export and Art. 17 erasure as first-class tools
 - **Zero-Knowledge Credentials:** AES-256-GCM encryption, browser-based entry
 - **Input Validation:** Zod schemas on all 37 tools
-- **Audit Log:** Every mutation tracked with tenant isolation; deletes snapshot the record for forensic restore
+- **Audit log** records changes within your account.
 
 ---
 
@@ -231,5 +222,5 @@ AI and design studio in Mallorca, working with clients worldwide. Building AI to
 
 ## License
 
-MIT — see [LICENSE](LICENSE). This repository contains documentation only.
+MIT · see [LICENSE](LICENSE). This repository contains documentation only.
 The CRM server is hosted at [crm.studiomeyer.io](https://crm.studiomeyer.io).

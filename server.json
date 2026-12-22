@@ -3,6 +3,6 @@
   "name": "io.studiomeyer/crm",
   "title": "StudioMeyer CRM",
   "description": "AI-native CRM. 37 tools: pipeline, leads, health scores, GDPR rights. EU-hosted, free tier.",
-  "version": "2.13.0",
+  "version": "2.17.1",
   "remotes": [{ "type": "streamable-http", "url": "https://crm.studiomeyer.io/mcp" }]
 }

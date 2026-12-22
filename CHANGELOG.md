@@ -1,8 +1,10 @@
 # Changelog
 
-## 2.13.0 — July 2026
+## 2.17.1
 
-Current version on the hosted service (crm.studiomeyer.io): **37 tools**.
+The hosted service checks export and preview options, preserves company fields in CSV files and detects duplicate phone numbers across different formats. You can read a company by ID without making an edit.
+
+## 2.13.0 · July 2026
 
 - **Agent-native tool surface** — 37 tools covering companies, contacts, deals, leads, notes, follow-ups, interactions, health scores, revenue analytics and an audit trail, plus a schema-discovery tool so an assistant can learn the data model instead of being told.
 - **GDPR subject rights as tools, not tickets** — `crm_gdpr` handles Article 15 access export and Article 17 erasure, with a `dryRun` preview of the cascade before anything is removed. EU-hosted in Frankfurt.
