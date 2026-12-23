@@ -24,6 +24,17 @@ If it helps you, sharing, testing, and feedback help us. If it could be better, 
 
 From a small studio in Palma de Mallorca.
 
+## Screenshots
+
+![StudioMeyer CRM overview](assets/screenshots/crm-product-overview.png)
+*Product overview*
+
+![Comparison with a classic CRM](assets/screenshots/crm-vs-classic-comparison.png)
+*Compared with a classic CRM*
+
+![MCP quick connect](assets/screenshots/crm-mcp-quick-connect.png)
+*Connect via MCP in seconds*
+
 ## What is this?
 
 StudioMeyer CRM is a hosted CRM you can use through the Model Context Protocol (MCP). Ask your assistant to find overdue follow-ups, summarize a deal or show your sales pipeline. The service stores your CRM records in PostgreSQL in Germany.
