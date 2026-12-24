@@ -222,8 +222,6 @@ AI and design studio in Mallorca, working with clients worldwide. Building AI to
 - [Website](https://studiomeyer.io)
 - [CRM Landing Page](https://studiomeyer.io/en/services/crm)
 - [Memory Server](https://memory.studiomeyer.io)
-- [GEO Server](https://geo.studiomeyer.io)
-- [Crew Server](https://crew.studiomeyer.io)
 
 ---
 
