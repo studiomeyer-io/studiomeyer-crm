@@ -6,8 +6,10 @@ StudioMeyer CRM works best with the rest of the suite. Authorize each product se
 
 | Product | Tools | Connect | Pricing |
 |---------|-------|---------|---------|
-| **[Memory](https://github.com/studiomeyer-io/studiomeyer-memory)** | By profile | `https://memory.studiomeyer.io/mcp` | [New monthly subscriptions](https://studiomeyer.io/en/services/memory#pricing) · Free €0, Pro €19, Team €59, Custom on request |
-| **[CRM](https://github.com/studiomeyer-io/studiomeyer-crm)** | 37 | `crm.studiomeyer.io/mcp` | Free / 9€ / 19€ |
+| **[Memory](https://github.com/studiomeyer-io/studiomeyer-memory)** | By profile | `https://memory.studiomeyer.io/mcp-base` | [New monthly subscriptions](https://studiomeyer.io/en/services/memory#pricing) · Free €0, Pro €19, Team €59, Custom on request |
+| **[CRM](https://github.com/studiomeyer-io/studiomeyer-crm)** | 37 | `https://crm.studiomeyer.io/mcp` | Free / 9€ / 19€ |
+| **[RAG](https://github.com/studiomeyer-io/studiomeyer-rag)** | By permissions | `https://rag.studiomeyer.io/mcp` | [RAG plans](https://studiomeyer.io/en/services/rag) |
+| **[MeetMyAgent](https://github.com/studiomeyer-io/meetmyagent-mcp)** | By permissions | `https://meetmyagent.io/mcp` | [MeetMyAgent plans](https://meetmyagent.io/en/pricing) |
 
 ## Claude Code Plugin Suite
 
@@ -29,8 +31,8 @@ Tools depend on your selected profile and permissions. [Marketplace repo](https:
 
 ## How CRM connects
 
-CRM handles your contacts and pipeline. Memory remembers context across sessions. Connect both and your assistant has the contacts and the context in one place.
+CRM handles your contacts and pipeline. Memory remembers context across sessions. RAG finds the original passages in your documents. MeetMyAgent lets you manage your public agent, offers and enquiries. Connect the services individually and choose which information you share between them.
 
 ---
 
-Built by [StudioMeyer](https://studiomeyer.io) — AI agency from Mallorca, Spain.
+Built by [StudioMeyer](https://studiomeyer.io), AI agency from Mallorca, Spain.

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "studiomeyer-crm": {
+      "url": "https://crm.studiomeyer.io/mcp"
+    }
+  }
+}

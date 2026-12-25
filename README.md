@@ -4,6 +4,8 @@
 
 # StudioMeyer CRM
 
+[Deutsch](README.de.md) · [Connect](https://studiomeyer.io/en/services/crm) · [Examples](examples/README.md)
+
 [![smithery badge](https://smithery.ai/badge/cod-gb2l/StudioMeyer-CRM)](https://smithery.ai/servers/cod-gb2l/StudioMeyer-CRM)
 
 **Manage contacts and deals from your AI client.** StudioMeyer CRM provides 37 tools, 4 resources and 3 prompts. Clients that support MCP Apps can display your pipeline in the chat.
@@ -18,7 +20,7 @@
 
 We have been building tools and systems for ourselves for the past two years. The fact that this repo is small and has few stars is not because it is new. It is because we only just decided to share what we have built. It is not a fresh experiment, it is a long story with a recent commit.
 
-We love building things and sharing them. We do not love social media tactics, growth hacks, or chasing stars and followers. So this repo is small. The code is real, it gets used, issues get answered. Judge for yourself.
+We love building things and sharing them. We do not love social media tactics, growth hacks, or chasing stars and followers. So this repo is small. The hosted CRM gets used, and issues get answered. Judge for yourself.
 
 If it helps you, sharing, testing, and feedback help us. If it could be better, an issue is more useful. If you build something with it, tell us at hello@studiomeyer.io. That genuinely makes our day.
 
@@ -37,7 +39,7 @@ From a small studio in Palma de Mallorca.
 
 ## What is this?
 
-StudioMeyer CRM is a hosted CRM you can use through the Model Context Protocol (MCP). Ask your assistant to find overdue follow-ups, summarize a deal or show your sales pipeline. The service stores your CRM records in PostgreSQL in Germany.
+StudioMeyer CRM is a hosted CRM you can use through the Model Context Protocol (MCP). Ask your assistant to find overdue follow-ups, summarize a deal or show your sales pipeline. The service stores your CRM records in PostgreSQL at Hetzner in Nuremberg, Germany (EU).
 
 ## Quick Start
 
@@ -55,7 +57,7 @@ claude mcp add --transport http crm https://crm.studiomeyer.io/mcp
 
 ### Cursor
 
-Open MCP settings, add an HTTP server and enter the server URL. Sign in through the browser.
+Open MCP settings, add an HTTP server and enter the server URL. Sign in through the browser. See the [Cursor config](examples/cursor.json) and [VS Code config](examples/vscode.json) for examples.
 
 ### Grok Bot
 
@@ -84,6 +86,8 @@ Subscribe and connect via the MCPize gateway.
 ---
 
 ## Tools (37)
+
+Hosted version 2.20.0 as of 25 December 2026 ([live status](https://crm.studiomeyer.io/health), [release notes](CHANGELOG.md)).
 
 ### Discovery & insight
 
@@ -125,7 +129,7 @@ Subscribe and connect via the MCPize gateway.
 
 | Tool | Description |
 |------|-------------|
-| `crm_gdpr` | Subject rights by natural language · **Art. 15** access export (the full record held for a data subject) and **Art. 17** erasure (preview the cascade with `dryRun`, then erase), logged for the compliance trail |
+| `crm_gdpr` | Subject rights by natural language · **Art. 15** access export (records associated with the data subject, with a count of entries requiring review) and **Art. 17** erasure (preview the cascade with `dryRun`, then erase), logged for the compliance trail |
 
 ### Management · delete (with `dryRun` safety)
 
@@ -206,7 +210,7 @@ Searches across companies, contacts, interactions, deals, notes, leads, and tags
 
 - Sign in with Google, GitHub, Discord or an email link or code. Using the link or the code completes the same sign-in attempt.
 - **OAuth 2.1** with PKCE S256 (RFC 8414, 7591, 9728, 7009)
-- CRM data is stored in PostgreSQL in Germany.
+- CRM data is stored in PostgreSQL at Hetzner in Nuremberg, Germany (EU).
 - **Multi-tenant:** Shared-table isolation enforced in the data layer, with a static CI gate that fails the build if a query forgets its tenant scope
 - **GDPR / DSGVO:** EU data residency + Art. 15 access export and Art. 17 erasure as first-class tools
 - **Zero-Knowledge Credentials:** AES-256-GCM encryption, browser-based entry
@@ -231,5 +235,5 @@ AI and design studio in Mallorca, working with clients worldwide. Building AI to
 
 ## License
 
-MIT · see [LICENSE](LICENSE). This repository contains documentation only.
+The [MIT license](LICENSE) covers the documentation, manifests and client configuration examples in this repository.
 The CRM server is hosted at [crm.studiomeyer.io](https://crm.studiomeyer.io).
