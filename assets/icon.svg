@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="StudioMeyer CRM">
+  <title>StudioMeyer CRM</title>
+  <rect width="512" height="512" rx="114" fill="#c6f135"/>
+  <g transform="translate(256 256) scale(0.94) translate(-258 -256)">
+    <rect x="112" y="100" width="172" height="232" rx="86" fill="none" stroke="#0a0a0a" stroke-width="50"/>
+    <rect x="228" y="180" width="172" height="232" rx="86" fill="none" stroke="#c6f135" stroke-width="78"/>
+    <rect x="228" y="180" width="172" height="232" rx="86" fill="none" stroke="#0a0a0a" stroke-width="50"/>
+  </g>
+</svg>
