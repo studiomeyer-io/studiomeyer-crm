@@ -87,7 +87,7 @@ Subscribe and connect via the MCPize gateway.
 
 ## Tools (37)
 
-Hosted version 2.20.1 as of 27 December 2026 ([live status](https://crm.studiomeyer.io/health), [release notes](CHANGELOG.md)).
+Hosted version 2.20.2 as of 27 December 2026 ([live status](https://crm.studiomeyer.io/health), [release notes](CHANGELOG.md)).
 
 ### Discovery & insight
 
@@ -169,7 +169,7 @@ Most tools read or update records in your own CRM account. The tools below go fu
 - `action: "status"` shows which keys are set and where the values come from.
 - `action: "disconnect"` removes the stored keys of one `service` (`stripe`, `webhook`, `telegram`, `smtp`) or one single `key`. On the main account, settings from the operator can apply again after removal, so check `action: "status"` afterwards.
 
-**Notifications.** When a deal moves to another stage, or is marked won or lost, the CRM sends that event to your webhook URL and your Telegram chat, if you set them up with `crm_connect`. If neither is configured, nothing is sent. Overdue follow-ups, hot leads and falling health scores are not pushed. `crm_attention` shows them.
+**Notifications.** When a deal moves to another stage, or is marked won or lost, the CRM sends that event to your webhook URL and your Telegram chat, if you set them up with `crm_connect`. If neither is configured, nothing is sent. Overdue follow-ups, hot leads and falling health scores are not pushed. `crm_attention` shows overdue follow-ups and hot leads, `crm_dashboard` shows health scores.
 
 **What the CRM does not do.** The CRM does not send emails to your customers. `crm_log_interaction` only records that an email, call or meeting happened. The CRM does not start payments and does not charge cards. `crm_sync_stripe` reads subscription data from Stripe when a Stripe key is stored.
 

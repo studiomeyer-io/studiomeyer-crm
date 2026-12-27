@@ -3,7 +3,7 @@
   "name": "io.studiomeyer/crm",
   "title": "StudioMeyer CRM",
   "description": "AI-native CRM. 37 tools: pipeline, leads, health scores, GDPR export and erasure. EU-hosted.",
-  "version": "2.20.1",
+  "version": "2.20.2",
   "repository": {
     "url": "https://github.com/studiomeyer-io/studiomeyer-crm",
     "source": "github"
