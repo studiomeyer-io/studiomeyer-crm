@@ -1,8 +1,14 @@
 # Changelog
 
+## 2.20.1 · 27 December 2026
+
+- The [connector guide](README.md#what-deletes-sends-or-changes-access) says what each delete tool removes or keeps, when the CRM sends a notification, and how `crm_connect` stores and removes integration keys.
+- The [public agent card](https://crm.studiomeyer.io/.well-known/agent-card.json) shows the current monthly prices.
+- The hosted service runs under its own unprivileged user.
+
 ## 2.20.0 · 25 December 2026
 
-The hosted service reports 2.20.0 in its [health endpoint](https://crm.studiomeyer.io/health) and [public agent card](https://crm.studiomeyer.io/.well-known/agent-card.json). It provides 37 tools, 4 resources and 3 prompts as documented in the [connector guide](README.md#tools-37).
+The hosted service provides 37 tools, 4 resources and 3 prompts as documented in the [connector guide](README.md#tools-37).
 
 - A subject access export with `crm_gdpr` and an email address returns the records associated with that person across companies. Records that cannot be attributed automatically are counted for manual review. See the [CRM whitepaper](https://studiomeyer.io/en/services/crm/whitepaper) for the documented change from 2.19.3.
 - CRM data is stored in PostgreSQL at Hetzner in Nuremberg, Germany (EU).

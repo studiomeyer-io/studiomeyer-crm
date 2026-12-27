@@ -87,7 +87,7 @@ Subscribe and connect via the MCPize gateway.
 
 ## Tools (37)
 
-Hosted version 2.20.0 as of 25 December 2026 ([live status](https://crm.studiomeyer.io/health), [release notes](CHANGELOG.md)).
+Hosted version 2.20.1 as of 27 December 2026 ([live status](https://crm.studiomeyer.io/health), [release notes](CHANGELOG.md)).
 
 ### Discovery & insight
 
@@ -129,7 +129,7 @@ Hosted version 2.20.0 as of 25 December 2026 ([live status](https://crm.studiome
 
 | Tool | Description |
 |------|-------------|
-| `crm_gdpr` | Subject rights by natural language · **Art. 15** access export (records associated with the data subject, with a count of entries requiring review) and **Art. 17** erasure (preview the cascade with `dryRun`, then erase), logged for the compliance trail |
+| `crm_gdpr` | Subject rights · **Art. 15** access export (`email` returns the data of that one person, `companyId` or `supportCode` returns the whole company account) and **Art. 17** erasure of a company account (`action: "erase"` with `companyId`, preview with `dryRun`), logged for the compliance trail |
 
 ### Management · delete (with `dryRun` safety)
 
@@ -144,6 +144,34 @@ Run a deletion with `dryRun: true` to review which records it would affect befor
 | `crm_lead_delete` | Hard-delete lead |
 | `crm_follow_up_delete` | Hard-delete follow-up |
 | `crm_interaction_delete` | Hard-delete a logged interaction |
+
+### What deletes, sends or changes access
+
+Most tools read or update records in your own CRM account. The tools below go further, so here is what each one does.
+
+**Deleting records.** Every delete tool accepts `dryRun: true`. The preview names the record and counts what else would be deleted or unlinked, and nothing is removed until the same call runs without `dryRun`. Deletes are permanent and are recorded in the audit log.
+
+| Tool | What a confirmed delete does |
+|------|------------------------------|
+| `crm_company_delete` | Permanently deletes the company together with its contacts, deals, notes, interactions, follow-ups, revenue entries and saved searches. Leads linked to the company stay, and their company link is cleared. |
+| `crm_contact_delete` | Permanently deletes the contact. Their interactions stay with the company, and the contact link on them is cleared. |
+| `crm_deal_delete` | Permanently deletes the deal. Its interactions, notes and follow-ups stay, and the deal link on them is cleared. |
+| `crm_note_delete` | Permanently deletes one note. |
+| `crm_lead_delete` | Permanently deletes one lead. A converted lead cannot be deleted. |
+| `crm_follow_up_delete` | Permanently deletes one follow-up. |
+| `crm_interaction_delete` | Permanently deletes one logged interaction. |
+| `crm_gdpr` with `action: "erase"` | Erases a whole company account by `companyId`, deletes the leads assigned to it and removes change details from related audit entries. `dryRun: true` shows the counts first. |
+| `crm_handoff` with `action: "delete"` | Permanently removes one task from the handoff list between your AI assistants. |
+
+**Integration keys and access.** `crm_connect` manages the keys for Stripe, a webhook, Telegram and SMTP.
+
+- `action: "connect"` returns a one-time link to a browser form. You enter the keys there, and they are stored encrypted (AES-256-GCM). They never pass through the chat.
+- `action: "status"` shows which keys are set and where the values come from.
+- `action: "disconnect"` removes the stored keys of one `service` (`stripe`, `webhook`, `telegram`, `smtp`) or one single `key`. On the main account, settings from the operator can apply again after removal, so check `action: "status"` afterwards.
+
+**Notifications.** When a deal moves to another stage, or is marked won or lost, the CRM sends that event to your webhook URL and your Telegram chat, if you set them up with `crm_connect`. If neither is configured, nothing is sent. Overdue follow-ups, hot leads and falling health scores are not pushed. `crm_attention` shows them.
+
+**What the CRM does not do.** The CRM does not send emails to your customers. `crm_log_interaction` only records that an email, call or meeting happened. The CRM does not start payments and does not charge cards. `crm_sync_stripe` reads subscription data from Stripe when a Stripe key is stored.
 
 ### System
 
