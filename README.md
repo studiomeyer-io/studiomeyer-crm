@@ -1,30 +1,22 @@
 <!-- studiomeyer-mcp-stack-banner:start -->
-> **Part of the [StudioMeyer MCP Stack](https://studiomeyer.io)** · Built in Mallorca 🌴 · ⭐ if you use it
+> **[More than memory. A brain for your AI.](https://studiomeyer.io)** · [studiomeyer.io](https://studiomeyer.io)
+>
+> Connects the dots. Learns from mistakes. Catches contradictions.
 <!-- studiomeyer-mcp-stack-banner:end -->
+
+<img src="assets/icon-512.png" alt="StudioMeyer CRM" width="72" />
 
 # StudioMeyer CRM
 
 [Deutsch](README.de.md) · [Connect](https://studiomeyer.io/en/services/crm) · [Examples](examples/README.md)
 
-[![smithery badge](https://smithery.ai/badge/cod-gb2l/StudioMeyer-CRM)](https://smithery.ai/servers/cod-gb2l/StudioMeyer-CRM)
-
-**Manage contacts and deals from your AI client.** StudioMeyer CRM provides 37 tools, 4 resources and 3 prompts. Clients that support MCP Apps can display your pipeline in the chat.
+**The CRM, right in the chat.** StudioMeyer CRM lets your AI manage companies, contacts, deals and follow-ups, with 37 tools, 4 resources and 3 prompts. Clients that support MCP Apps can display your pipeline in the chat. StudioMeyer CRM is a separate StudioMeyer product.
 
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.studiomeyer%2Fcrm-blue)](https://registry.modelcontextprotocol.io/servers/io.studiomeyer/crm)
 [![MCPize](https://img.shields.io/badge/MCPize-studiomeyer--crm-purple)](https://mcpize.com/mcp/studiomeyer-crm)
 [![Glama](https://glama.ai/mcp/servers/studiomeyer-io/studiomeyer-crm/badges/score.svg)](https://glama.ai/mcp/servers/studiomeyer-io/studiomeyer-crm)
 
 ---
-
-## A note from us
-
-We have been building tools and systems for ourselves for the past two years. The fact that this repo is small and has few stars is not because it is new. It is because we only just decided to share what we have built. It is not a fresh experiment, it is a long story with a recent commit.
-
-We love building things and sharing them. We do not love social media tactics, growth hacks, or chasing stars and followers. So this repo is small. The hosted CRM gets used, and issues get answered. Judge for yourself.
-
-If it helps you, sharing, testing, and feedback help us. If it could be better, an issue is more useful. If you build something with it, tell us at hello@studiomeyer.io. That genuinely makes our day.
-
-From a small studio in Palma de Mallorca.
 
 ## Screenshots
 
@@ -84,6 +76,15 @@ https://mcpize.com/mcp/studiomeyer-crm
 Subscribe and connect via the MCPize gateway.
 
 ---
+
+
+## A note from us
+
+We have been building tools and systems for ourselves for the past two years. The fact that this repo is small and has few stars is not because it is new. It is because we only just decided to share what we have built. It is not a fresh experiment, it is a long story with a recent commit.
+
+We love building things and sharing them. We do not love social media tactics, growth hacks, or chasing stars and followers. So this repo is small. The hosted CRM gets used, and issues get answered. Judge for yourself.
+
+If it helps you, sharing, testing, and feedback help us. If it could be better, an issue is more useful. If you build something with it, tell us at hello@studiomeyer.io. That genuinely makes our day.
 
 ## Tools (37)
 
@@ -226,11 +227,11 @@ Searches across companies, contacts, interactions, deals, notes, leads, and tags
 
 [Monthly plans on studiomeyer.io](https://studiomeyer.io/en/services/crm#pricing) cover the hosted CRM. The [Gumroad membership](https://studiomeyer.gumroad.com/l/crm) covers CRM Pro.
 
-| Plan | Price | Included |
-|------|-------|----------|
-| **Free** | €0/mo | 37 tools, 50 companies, 200 contacts, 100 deals, 5,000 calls/day |
-| **Pro** | €9/mo | 37 tools, 500 companies, 5,000 contacts, 50,000 calls/day |
-| **Team** | €19/mo | 37 tools, unlimited records, 20 API keys, 100,000 calls/day |
+| Plan | Included |
+|------|----------|
+| **Free** | 37 tools, 50 companies, 200 contacts, 100 deals, 5,000 calls/day |
+| **Pro** | 37 tools, 500 companies, 5,000 contacts, 50,000 calls/day |
+| **Team** | 37 tools, unlimited records, 20 API keys, 100,000 calls/day |
 
 ---
 
@@ -249,17 +250,17 @@ Searches across companies, contacts, interactions, deals, notes, leads, and tags
 
 ## Built by StudioMeyer
 
-AI and design studio in Mallorca, working with clients worldwide. Building AI tools since 2024.
+StudioMeyer · A brain for your AI · [studiomeyer.io](https://studiomeyer.io)
 
 - [Website](https://studiomeyer.io)
 - [CRM Landing Page](https://studiomeyer.io/en/services/crm)
-- [Memory Server](https://memory.studiomeyer.io)
+- [Memory](https://studiomeyer.io/en/services/memory)
 
 ---
 
 ## About StudioMeyer
 
-[StudioMeyer](https://studiomeyer.io) is an AI and design studio based in Palma de Mallorca, working with clients worldwide. We build custom websites and AI infrastructure for small and medium businesses. Production stack on Claude Agent SDK, MCP and n8n, with Sentry, Langfuse and LangGraph for observability and an in-house guard layer.
+StudioMeyer · A brain for your AI · [studiomeyer.io](https://studiomeyer.io)
 
 ## License
 

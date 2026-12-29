@@ -1,3 +1,5 @@
+<img src="assets/icon-512.png" alt="StudioMeyer CRM" width="72" />
+
 # StudioMeyer CRM
 
 [English](README.md) · [KI verbinden](https://studiomeyer.io/de/services/crm) · [Whitepaper](https://studiomeyer.io/de/services/crm/whitepaper) · [Beispiele](examples/README.md)
@@ -86,3 +88,7 @@ CRM-Daten werden in PostgreSQL bei Hetzner in Nürnberg, Deutschland (EU), gespe
 [StudioMeyer](https://studiomeyer.io) betreibt den gehosteten CRM-Dienst. Für die Dokumentation, Manifeste und Client-Beispiele hier im Repository gilt die [MIT-Lizenz](LICENSE).
 
 [Änderungen](CHANGELOG.md) · [MCP-Registry](server.json) · [Weitere Connectoren](ECOSYSTEM.md) · [Sicherheit melden](SECURITY.md)
+
+---
+
+StudioMeyer · Ein Gehirn für deine KI · [studiomeyer.io](https://studiomeyer.io)
