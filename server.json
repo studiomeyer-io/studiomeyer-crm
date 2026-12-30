@@ -3,7 +3,7 @@
   "name": "io.studiomeyer/crm",
   "title": "StudioMeyer CRM",
   "description": "The CRM, right in the chat. Manage companies, contacts, deals and follow-ups with your AI.",
-  "version": "2.20.2",
+  "version": "2.22.3",
   "repository": {
     "url": "https://github.com/studiomeyer-io/studiomeyer-crm",
     "source": "github"
