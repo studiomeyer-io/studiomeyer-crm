@@ -56,7 +56,7 @@ Probiere zum Beispiel „Zeige mir die überfälligen Wiedervorlagen und Angebot
 
 ## MCP-Werkzeuge
 
-Der gehostete Dienst meldet Version 2.20.2 (27. Dezember 2026, [Live-Status](https://crm.studiomeyer.io/health)). Die vollständige [Werkzeugreferenz](README.md#tools-37) enthält alle 37 Werkzeuge. Vor dem Anlegen oder Ändern von Daten kann dein Assistent mit `crm_schema` die Felder und zulässigen Werte prüfen.
+Der gehostete Dienst meldet Version 2.22.3 (30. Dezember 2026, [Live-Status](https://crm.studiomeyer.io/health)). Die vollständige [Werkzeugreferenz](README.md#tools-37) enthält alle 37 Werkzeuge. Vor dem Anlegen oder Ändern von Daten kann dein Assistent mit `crm_schema` die Felder und zulässigen Werte prüfen.
 
 | Anwendungsfall | Beispielwerkzeuge |
 | --- | --- |

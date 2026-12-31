@@ -88,7 +88,7 @@ If it helps you, sharing, testing, and feedback help us. If it could be better, 
 
 ## Tools (37)
 
-Hosted version 2.20.2 as of 27 December 2026 ([live status](https://crm.studiomeyer.io/health), [release notes](CHANGELOG.md)).
+Hosted version 2.22.3 as of 30 December 2026 ([live status](https://crm.studiomeyer.io/health), [release notes](CHANGELOG.md)).
 
 ### Discovery & insight
 
@@ -229,8 +229,8 @@ Searches across companies, contacts, interactions, deals, notes, leads, and tags
 
 | Plan | Included |
 |------|----------|
-| **Free** | 37 tools, 50 companies, 200 contacts, 100 deals, 5,000 calls/day |
-| **Pro** | 37 tools, 500 companies, 5,000 contacts, 50,000 calls/day |
+| **Free** | 37 tools, 50 companies, 200 contacts, 100 deals, 1 API key, 5,000 calls/day |
+| **Pro** | 37 tools, 500 companies, 5,000 contacts, 1,000 deals, 3 API keys, 50,000 calls/day |
 | **Team** | 37 tools, unlimited records, 20 API keys, 100,000 calls/day |
 
 ---
